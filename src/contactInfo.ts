@@ -1,6 +1,6 @@
 export const contactInfo = {
-  email: "rajkaushal02@gmail.com",
-  phoneLabel: "+91 91409 76178",
-  phoneTel: "+919140976178",
-  whatsapp: "919140976178",
+  email: "suryap813@gmail.com",
+  phoneLabel: "+91 99365 84975",
+  phoneTel: "+919936584975",
+  whatsapp: "919936584975",
 } as const;

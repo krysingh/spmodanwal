@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { FormEvent } from "react";
+import { contactInfo } from "@/contactInfo";
 
 type SubmissionResponse = {
   error?: string;
@@ -73,7 +74,7 @@ export default function ContactForm() {
         <input id="inquiry-website" name="website" tabIndex={-1} autoComplete="off" />
       </div>
       <p className="contact-consent-note">
-        Your details will be sent by email to rajkaushal02@gmail.com so the office can respond to your inquiry.
+        Your details will be sent by email to {contactInfo.email} so the office can respond to your inquiry.
       </p>
       {status && (
         <p className={`contact-form-status ${status.type}`} role={status.type === "error" ? "alert" : "status"} aria-live="polite">
