@@ -691,3 +691,61 @@ img,video,canvas,svg{max-width:100%}
   .social-media-toggle-button{width:40px;min-width:40px;height:128px;min-height:128px}
   .whatsapp-float{left:12px;bottom:12px}
 }
+
+@media(max-width:900px){
+  .header{height:64px;min-height:64px;flex-wrap:nowrap;padding:8px 4%;gap:12px}
+  .header .brand{min-width:0}
+  .header .brand b{font-size:16px}
+  .header .brand small{font-size:7px}
+  .header-cta{display:none}
+  .mobile-menu-button{display:grid;flex:0 0 42px;place-items:center;z-index:23;width:42px;height:42px;margin-left:auto;padding:0;color:#f3ca66;background:#ffffff0d;border:1px solid #e8bd5680;border-radius:8px;cursor:pointer}
+  .mobile-menu-button svg{width:22px;height:22px}
+  .header nav{position:absolute;z-index:22;top:64px;left:0;right:0;display:flex;order:initial;width:100%;max-height:0;overflow:hidden;padding:0 4%;flex-direction:column;align-items:stretch;gap:0;background:#071525;border-top:1px solid #ffffff12;box-shadow:0 14px 24px #07152555;opacity:0;visibility:hidden;transform:translateY(-8px);transition:max-height .25s ease,padding .25s ease,opacity .18s ease,transform .25s ease,visibility .25s; font-size:13px}
+  .header nav.is-open{max-height:360px;padding:10px 4% 16px;opacity:1;visibility:visible;transform:translateY(0)}
+  .header nav>a:not(.mobile-nav-cta){display:block;padding:12px 10px;border-bottom:1px solid #ffffff12}
+  .header nav .mobile-nav-cta{display:flex;width:100%;margin-top:12px;padding:12px 16px}
+
+  .hero{grid-template-columns:minmax(0,1.05fr) minmax(230px,.95fr);padding-left:5%;padding-right:5%}
+  .hero h1{font-size:clamp(32px,5vw,42px)}
+  .service-grid,.testimonial-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .about-intro,.profile-overview{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:28px}
+  .contact-layout{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  .footer-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .dashboard{grid-template-columns:190px minmax(0,1fr)}
+  .dash-main{min-width:0;padding:20px}
+  .dash-sidebar{min-width:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-card{min-width:0}
+  .inquiry-table{max-width:100%;overflow:auto}
+  .inquiry-table table{min-width:650px}
+}
+
+@media(max-width:650px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .service-grid,.testimonial-grid,.about-intro,.profile-overview,.contact-layout,.mission-grid,.why-grid,.credentials-grid,.practice-grid,.map-box{grid-template-columns:minmax(0,1fr)}
+  .about-intro,.profile-overview{gap:22px}
+  .contact-layout{gap:18px}
+  .footer-main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dashboard{display:block}
+  .dash-sidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:10px}
+  .dash-logo{grid-column:1/-1}
+  .dash-sidebar>a{min-width:0;padding:10px 8px}
+  .dash-main{padding:12px}
+  .dash-top{align-items:flex-start;gap:8px}
+  .dash-top span:last-child{max-width:55%;text-align:right}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-card{padding:11px 8px;gap:8px}
+  .inquiry-table{max-width:calc(100vw - 24px)}
+  .inquiry-table table{min-width:650px}
+}
+
+@media(max-width:420px){
+  .footer-main{grid-template-columns:minmax(0,1fr)}
+  .footer-brand{grid-column:auto}
+  .stats{grid-template-columns:minmax(0,1fr)}
+  .dash-top{flex-direction:column}
+  .dash-top span:last-child{max-width:100%;text-align:left}
+  .dash-sidebar{grid-template-columns:minmax(0,1fr)}
+  .dash-logo{grid-column:auto}
+  .inquiry-table{max-width:calc(100vw - 24px)}
+}
